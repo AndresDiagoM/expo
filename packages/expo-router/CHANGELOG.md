@@ -1,5 +1,11 @@
 # Changelog
 
+## 59.0.7
+
+### Patch Changes
+
+- Fix options set with `<Stack.Screen options>` inside a route not applying while `activityEnabled` hides the route, which showed the route name as the header title of a tab that was never opened or that a deep link opened under a modal. ([#55881](https://github.com/expo/expo/pull/55881) by [@huntie](https://github.com/huntie))
+
 ## 59.0.6
 
 ### Patch Changes

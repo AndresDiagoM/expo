@@ -1,5 +1,12 @@
 # Changelog
 
+## 59.0.7
+
+### Patch Changes
+
+- Updated dependencies.
+  - babel-preset-expo@59.0.6
+
 ## 59.0.6
 
 ### Patch Changes
